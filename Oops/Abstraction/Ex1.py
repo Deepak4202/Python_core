@@ -19,4 +19,4 @@ obj = Dog()
 print(animal.sound.__isabstractmethod__)
 print(animal.__abstractmethods__)
 
-print(animal.__isabstractclass__)
+#print(animal.__isabstractclass__)

@@ -13,9 +13,17 @@ with open("Test2.txt",'r') as fp :
         if a == "":
             break
 
-        print(a.strip())
+        print(a)
         print(fp.tell())
 
     fp.seek(10)
     print(fp.read(5))
 
+
+#
+# from pathlib import Path
+#
+# p = Path('..\\coding')
+#
+# for i in p.iterdir():
+#     print(i)

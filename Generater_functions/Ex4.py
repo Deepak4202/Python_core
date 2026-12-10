@@ -4,6 +4,6 @@ def stringReverse(n):
         yield n[len(n)-i]
 
 a = stringReverse(input("Enter a Number : "))
-
+print("==========")
 for i in a:
     print(i)

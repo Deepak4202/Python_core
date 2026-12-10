@@ -1,5 +1,14 @@
-import y
+# import y
+#
+# a = 20
+#
+# print(__name__)
 
-a = 20
+print("Module A started")
 
-print(__name__)
+def func_a():
+    print("Function A")
+    from y import func_b
+    func_b()
+
+print("Module A finished")

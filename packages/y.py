@@ -1,5 +1,12 @@
-import x
+# import x
+#
+# b =20
+#
+# print(__name__)
 
-b =20
+print("Module B started")
 
-print(__name__)
+def func_b():
+    print("Function B")
+
+print("Module B finished")

@@ -1,0 +1,8 @@
+total trancations: 4
+total amount of cats: 700
+total amount of errors: 2
+total amount of clean: 2
+Category: Food
+ amount: 500
+Category: Travel
+ amount: 200

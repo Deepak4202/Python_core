@@ -17,6 +17,6 @@ def a(file,mode):
 with a("test3.txt","w+") as fp :
 
     fp.write("Hi my name is deepak")
-    fp.seek(0)
+    fp.seek(2)
 
     print(fp.read())

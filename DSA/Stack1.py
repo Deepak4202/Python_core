@@ -15,9 +15,7 @@ def validString(n: str) -> bool:
 
             top = es.pop()
 
-            if i == ')' and top != '(' or \
-               i == '}' and top != '{' or \
-               i == ']' and top != '[':
+            if i == ')' and top != '(' or  i == '}' and top != '{' or i == ']' and top != '[':
                 return False
 
     return len(es) == 0
